@@ -3,8 +3,7 @@
 Aplikasi mobile untuk mencatat kondisi lapangan. Data disimpan secara lokal di perangkat menggunakan SQLite, sehingga bisa dipakai tanpa internet setelah aplikasi termuat.
 
 **Nama:** Jaffna Naufal  
-**NIM/NIS:** (isi di sini)  
-**Kelas:** (isi di sini)
+**NIM/NIS:** 41155050240003  
 
 ## Teknologi
 
